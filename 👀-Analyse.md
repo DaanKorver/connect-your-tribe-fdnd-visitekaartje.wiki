@@ -1,0 +1,1 @@
+Ik vond mijn vorige visitekaartje te leuk om te vervangen dus heb daarom het besluit genomen om door te itereren op het visitekaartje wat ik al had. Ik ben gaan kijken naar wat ik nog zou kunnen aanpassen en ondervond dat er wel iets meer animatie in mocht. Daarnaast wou ik nog een paar kleine toevoegingen toevoegen zoals texture en API intergratie.
